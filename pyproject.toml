@@ -1,0 +1,15 @@
+[project]
+name = "edgar-client"
+version = "0.1.0"
+description = "Typed, rate-limited Python client for the SEC EDGAR APIs"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "fastapi-mcp>=0.4.0",
+    "pydantic>=2.12.5",
+    "uvicorn>=0.30.0",
+]
+
+[project.scripts]
+edgar-client = "edgar_client.cli:main"
